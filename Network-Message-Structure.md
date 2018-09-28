@@ -50,6 +50,6 @@ AddByteStartOfToArray(clientMessageAsByteArray, (byte)NetworkMessageType.createT
 10. Turret Right
 11. Stop Turret
 12. Object State Update
-* 
+* {"Name":"NickBot","Type":"Tank","X":-46.210533142089847,"Y":9.048311233520508,"ForwardX":0.0,"ForwardY":0.0,"Heading":268.08856201171877,"TurretHeading":88.5303955078125,"TurretForwardX":0.0,"TurretForwardY":0.0,"Health":10,"Ammo":9}}}} 
 
 
