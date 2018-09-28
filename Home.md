@@ -1,1 +1,1 @@
-Welcome to the MSTanks wiki!
+See the sidebar for documents on various aspects of the challenge.
