@@ -1,3 +1,8 @@
+In MSTank, clients communicate with the server via TCP. Each TCP message is structured as an array of bytes. The first byte signifies the type of message, and allows the receiver to determine how the rest of the message should be parsed. 
+
+For most of the messages below, no further message arguments are required, and the entire message consists only of the message type.
+
+
    ```c#
     test = 0,
     createTank = 1,
@@ -13,3 +18,25 @@
     stopTurret = 11,
     objectUpdate=12,
 ```
+
+Where the message requires parameters (e.g. createTank, which requires a "Name" argument), this is structured as a JSON object.
+
+
+So, for example, when sending the request to the server to create your tank, you'll send a byte array consisting of a byte of value 1, followed by a byte encoding of whatever the appropriate JSON object is.
+
+
+```c#
+string json = JsonConvert.SerializeObject(new { Name = name});
+byte[] clientMessageAsByteArray = Encoding.ASCII.GetBytes(json);
+
+//helper method to insert a byte at the start of an existing byte array
+AddByteStartOfToArray(clientMessageAsByteArray, (byte)NetworkMessageType.createTank);
+```
+
+
+# Message Dictionary
+
+1. Create Tank 
+{"Name":"YourName"}
+
+
