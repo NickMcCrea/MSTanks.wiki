@@ -36,7 +36,20 @@ AddByteStartOfToArray(clientMessageAsByteArray, (byte)NetworkMessageType.createT
 
 # Messages 
 
+0. Test
 1. Create Tank 
 * {"Name":"YourName"}
+2. Despawn Tank
+3. Fire
+4. Forward
+5. Reverse
+6. Left
+7. Right
+8. Stop
+9. Turret Left
+10. Turret Right
+11. Stop Turret
+12. Object State Update
+* 
 
 
