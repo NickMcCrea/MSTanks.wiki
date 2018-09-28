@@ -34,9 +34,9 @@ AddByteStartOfToArray(clientMessageAsByteArray, (byte)NetworkMessageType.createT
 ```
 
 
-# Message Dictionary
+# Message 
 
 1. Create Tank 
-{"Name":"YourName"}
+* {"Name":"YourName"}
 
 
