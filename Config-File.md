@@ -1,4 +1,4 @@
-If you place a file named "tanks.ini" in the same location as the executable, you can override a number of the default game settings. 
+If you place a file named **tanks.ini** in the same location as the executable, you can override a number of the default game settings. 
 
 Here's a sample tanks.ini structure:
 
