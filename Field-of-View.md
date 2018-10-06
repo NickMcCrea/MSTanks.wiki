@@ -1,0 +1,1 @@
+Each tank has a field of view, based on the direction the turret is pointing.
