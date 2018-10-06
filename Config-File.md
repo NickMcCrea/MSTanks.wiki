@@ -2,7 +2,7 @@ If you place a file named "tanks.ini" in the same location as the executable, yo
 
 Here's a sample tanks.ini structure:
 
-
+```
 ipaddress:0.0.0.0
 port:8052
 game_time:300
@@ -21,3 +21,4 @@ fire_interval:2
 projectile_force:2000
 starting_health:10
 starting_ammo:10
+```
