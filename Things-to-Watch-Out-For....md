@@ -6,4 +6,4 @@ Java is the opposite. If you are writing a client in a language which has signed
 
 ## Negative ID values 
 
-Unity uses negative values for the ID of any objects which are spawned via code (rather than placed in the scene via the editor). Therefore, most of the game objects in MS Tanks have IDs which are negative. Don't be alarmed!
+Unity uses negative values for the ID of any objects which are spawned via code (rather than placed in the scene via the editor). Therefore, most of the game objects in MS Tanks have IDs which are negative. Don't be alarmed, it's not some parsing error. This is normal.
