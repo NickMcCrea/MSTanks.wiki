@@ -4,7 +4,9 @@
 
 3. Players get points for destroying other players, then "banking" the kill in a goal zone. If you die before banking your score, you don't get awarded anything, so make sure you bank your points intermittently.
 
-4. A "snitch" may appear towards the end of the game. Any player who successfully captures and banks a snitch, will gain a large number of points. Killing any a player holding a snitch is also very rewarding.
+4. Disconnects mean you lose all of your accumulated points. When you reconnect, you'll be back at 0. 
+
+5. A "snitch" may appear towards the end of the game. Any player who successfully captures and banks a snitch, will gain a large number of points. Killing any a player holding a snitch is also very rewarding.
 
 
 
