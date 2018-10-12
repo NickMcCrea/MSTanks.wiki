@@ -9,4 +9,11 @@
 5. A "snitch" may appear towards the end of the game. Any player who successfully captures and banks a snitch, will gain a large number of points. Killing any a player holding a snitch is also very rewarding.
 
 
-## Things You Shouldn't Do (even though they'd be kinda cool)
+## Things You Shouldn't Do (based on things you've actually asked us if you can do)
+
+1. Spawn multiple tanks per team. 
+* Not secretly-coordinating tanks
+* Nor decoy tanks, 
+* Nor sitting duck tanks to kill by yourselves.
+
+2. Don't try to DDOS other teams.
