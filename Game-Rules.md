@@ -9,4 +9,4 @@
 5. A "snitch" may appear towards the end of the game. Any player who successfully captures and banks a snitch, will gain a large number of points. Killing any a player holding a snitch is also very rewarding.
 
 
-
+## Things You Shouldn't Do (even though they'd be kinda cool)
