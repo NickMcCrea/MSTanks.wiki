@@ -1,6 +1,6 @@
 1. The winner is the player with the highest score at the end of the match.
 
-2. Players have 10 health and 10 ammo when they spawn. Health and ammo pickups will periodically appear in the arena, these can be collected to replenish your tank.
+2. Players have 5 health and 10 ammo when they spawn. Health and ammo pickups will periodically appear in the arena, these can be collected to replenish your tank.
 
 3. Players get points for destroying other players, then "banking" the kill in a goal zone. If you die before banking your score, you don't get awarded anything, so make sure you bank your points intermittently.
 
