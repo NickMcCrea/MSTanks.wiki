@@ -10,7 +10,7 @@ Unity uses negative values for the ID of any objects which are spawned via code 
 
 ## Server Spamming
 
-Don't spam the server. Each client has a dedicated listening thread on the server. Each listening thread reads one message, then sleeps for 50 milliseconds. So make sure you're not spamming - all you're doing is building up a queue of messages that the server won't get through. 
+Don't spam the server. Each client has a dedicated listening thread on the server. Each listening thread reads one message, then sleeps for a short period. So make sure you're not spamming - all you're doing is building up a queue of messages that the server won't get through. 
 
 Note that spamming will also only disadvantage you - the listening threads of other clients will be unaffected.
 
