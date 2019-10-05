@@ -1,11 +1,11 @@
 ## Camera
 
-* Use the [ and ] keys to cycle between targets for the camera. 
-* Use RETURN to re-focus the camera on the center spot.
-* Arrow keys control the camera movement around the target. 
-* Left shift and left control alter the camera elevation.
-* R will reset the camera, in case it gets stuck.
-* Tab will look at the scoreboard.
+* Use the **[ and ]** keys to cycle between targets for the camera. 
+* Use **RETURN **to re-focus the camera on the center spot.
+* **Arrow keys** control the camera movement around the target. 
+* **Left shift and left control** alter the camera elevation.
+* **R **will reset the camera, in case it gets stuck.
+* **Tab** will look at the scoreboard.
 
 
 ## Spawning Practice Tanks
