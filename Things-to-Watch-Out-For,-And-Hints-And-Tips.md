@@ -23,3 +23,4 @@ Always be checking your latest update state and correct your plans accordingly.
 ## Names format 
 
 The name format for tanks is as follows > _team_name_:_tank_name_
+if you try to spawn a bot without a team name no tank bot will be spawned
