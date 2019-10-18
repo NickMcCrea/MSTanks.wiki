@@ -19,3 +19,7 @@ Note that spamming will also only disadvantage you - the listening threads of ot
 Even though you can ask the server to move you 20 forward, you don't know you'll be where you think you'll be - there could be someone in your way, or a wall, or you could be hit by a projectile that changes your trajectory.
 
 Always be checking your latest update state and correct your plans accordingly.
+
+## Names format 
+
+The name format for tanks is as follows > _team_name_:_tank_name_
