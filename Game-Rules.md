@@ -1,4 +1,4 @@
-1. The winner is the team with the highest score at the end of the match.
+1. The winner is the team with the highest score at the end of the match. Teams should be composed of 4 bots.
 
 2. Players have finite health and ammo. Health and ammo pickups will periodically appear in the arena, these can be collected to replenish your tank.
 
