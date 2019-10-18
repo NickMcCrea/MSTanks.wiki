@@ -8,6 +8,9 @@
 
 5. A "snitch" may appear towards the end of the game. Any player who successfully captures and banks a snitch, will gain a large number of points. Killing any a player holding a snitch is also very rewarding.
 
+6. Team bots must have individual IP/Port combinations. You can run all of your team bots from the same machine (so they'll share IP in this case) but you have to have separate processes per bot (so they'll have separate port numbers).
+
+7. Team bots can communicate directly, if you want to share information between them. It isn't mandatory - the team can be composed of 3 identical bots acting independently (but you probably want to prevent friendly fire somehow...)
 
 ## Things You Shouldn't Do (based on things you've actually asked us if you can do)
 
