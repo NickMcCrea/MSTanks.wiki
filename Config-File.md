@@ -8,7 +8,7 @@ port:8052
 game_time:300
 kill_capture_mode:true
 snitch_enabled:true
-team_mode:false
+team_mode:true
 snitch_spawn_threshold:90
 snitch_goal_points:20
 snitch_kill_points:5
