@@ -15,7 +15,7 @@ snitch_kill_points:2
 kill_points:1
 health_packs_active:2
 ammo_packs_active:2
-turret_rotation_speed:2.5
+turret_rotation_speed:5
 movement_speed:10
 turn_speed:100
 fire_interval:2
