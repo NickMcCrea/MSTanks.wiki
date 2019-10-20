@@ -11,7 +11,7 @@ snitch_enabled:true
 team_mode:true
 snitch_spawn_threshold:90
 snitch_goal_points:5
-snitch_kill_points:5
+snitch_kill_points:2
 kill_points:1
 health_packs_active:2
 ammo_packs_active:2
